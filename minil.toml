@@ -1,5 +1,5 @@
 name   = "Locale-Scope"
-badges = ["travis"]
+badges = ["github-actions/test.yml"]
 
 module_maker = "ModuleBuild"
 
