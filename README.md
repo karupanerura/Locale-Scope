@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/karupanerura/Locale-Scope.svg?branch=master)](https://travis-ci.org/karupanerura/Locale-Scope)
+[![Actions Status](https://github.com/karupanerura/Locale-Scope/actions/workflows/test.yml/badge.svg)](https://github.com/karupanerura/Locale-Scope/actions)
 # NAME
 
 Locale::Scope - scope based setlocale(3)
